@@ -37,12 +37,12 @@ Entity classes were generated from class diagram in Visual Paradigm (teamwork).
 
 ### DAO + Implementation
 * Player - Simon
-* Team - Andrej
+* Team + PlayerInfo - Andrej
 * Manager - Jan
 * Club - David
 
 ### Unit Tests
 * Player - David
-* Team - Jan
+* Team + PlayerInfo - Jan
 * Manager - Andrej
 * Club - Simon

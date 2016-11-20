@@ -1,10 +1,10 @@
 ## Meeting notes from last seminar:
 
-1. manager-player association
+1. ~~manager-player association~~
 2. equals/hashcode based on id - ask Adamek
 3. advanced javax.validation
 4. update tests
-5. 2 dirrectional mapping manager-team
+5. ~~2 dirrectional mapping manager-team~~
 6. key-value enum
 
 ### notes (Honza):

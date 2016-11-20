@@ -5,7 +5,7 @@
 3. advanced javax.validation
 4. update tests
 5. ~~2 dirrectional mapping manager-team~~
-6. ~~key-value enum
+6. ~~key-value enum~~
 
 ### notes (Honza):
 

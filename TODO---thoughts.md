@@ -5,6 +5,8 @@ Meeting notes from last seminar:
 4. update tests
 5. 2 dirrectional mapping manager-team
 6. key-value enum
+** sdf
+** sdfsd
 
 notes (Honza):
 1. done

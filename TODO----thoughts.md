@@ -17,6 +17,12 @@
  2. ManagerTest - removing @Transactional reveals uniqueConstraintViolation - each test stores manager with the same email
  3. PlayerTest - was OK but I have added unique constraint on player.email which now causes the same problem as 4.ii
 5. done, added mappedBy
+6. not done
+
+
+### notes (Simon):
+
+3. Added some more validations. Please review if does it make sense to you.
 6. done
 
 ## TODO:

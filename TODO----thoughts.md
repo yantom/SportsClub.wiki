@@ -24,3 +24,6 @@
 * **update tests**
 * **review/update equlas/hashcode**
 * add javax.Validation annotations to other classes
+* **start working on 2nd milestone**
+
+# 2nd milestone progress

@@ -5,7 +5,7 @@
 3. advanced javax.validation
 4. update tests
 5. ~~2 dirrectional mapping manager-team~~
-6. key-value enum
+6. ~~key-value enum
 
 ### notes (Honza):
 
@@ -17,7 +17,7 @@
  2. ManagerTest - removing @Transactional reveals uniqueConstraintViolation - each test stores manager with the same email
  3. PlayerTest - was OK but I have added unique constraint on player.email which now causes the same problem as 4.ii
 5. done, added mappedBy
-6. not done
+6. done
 
 ## TODO:
 

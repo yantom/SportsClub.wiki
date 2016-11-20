@@ -19,3 +19,9 @@
  4. PlayerTest - was OK but I have added unique constraint on player.email which now causes the same problem as 4.iii
 5. done, added mappedBy
 6. not done
+
+## TODO:
+
+* **update tests**
+* **review/update equlas/hashcode**
+* add javax.Validation annotations to other classes

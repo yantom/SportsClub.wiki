@@ -21,11 +21,11 @@
 
 
 ### notes (Simon):
-1.
-2.
+1.                          
+2.                        
 3. Added some more validations. Please review if does it make sense to you.
-4.
-5.
+4.                          
+5.                           
 6. done
 
 ## TODO:

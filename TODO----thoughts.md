@@ -10,7 +10,7 @@
 ### notes:
 
 2. I have already meet the case when equals/hashcode based on id caused trouble (adding entity into hashset before persist). I have updated equals and hashcode of player and team entity, please review.
-3. Added validation for Manager class and some minor stuff to others (NotNull, max, min jerseyNumber ...). Added **custom** @Past validation on Player DOB because Hibernate validator doesn't support LocalDate. David please check that it's working as expected in PlayerTest ;)
+3. Added validation for Manager class and some minor stuff to others (NotNull, max, min jerseyNumber ...). Added **custom** @Past validation on Player DOB because Hibernate validator doesn't support LocalDate.
 4. Updated TeamTest, now working on PlayerInfo test, some additional thoughts:
  1. Either remove @Transactional if you don't use entity manager in tests, or add @Rollback(false) (discussed on seminar)
  2. ManagerTest - removing @Transactional reveals uniqueConstraintViolation - each test stores manager with the same email

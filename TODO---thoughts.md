@@ -14,9 +14,8 @@
 3. Added validation for Manager class and some minor stuff to others (NotNull jerseyNumber ...)
 4. Updated TeamTest, now working on PlayerInfo test, some additional thoughts:
  1. Either remove @Transactional if you don't use entity manager in tests, or add @Rollback(false) (discussed on seminar)
- 2. ClubTest uses method of tested entity in after method (clubDao.deleteClub) - Generally, I don't thing that is good practice - if deleteClub is not working whole testclass might stop working
- 3. ManagerTest - removing @Transactional reveals uniqueConstraintViolation - each test stores manager with the same email
- 4. PlayerTest - was OK but I have added unique constraint on player.email which now causes the same problem as 4.iii
+ 2. ManagerTest - removing @Transactional reveals uniqueConstraintViolation - each test stores manager with the same email
+ 3. PlayerTest - was OK but I have added unique constraint on player.email which now causes the same problem as 4.iii
 5. done, added mappedBy
 6. not done
 

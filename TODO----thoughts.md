@@ -28,5 +28,6 @@
 
 * return values of create (void / id / entity) and update (void / entity)
 * renaming PlayerInfo to.. TeamPlayerAssociation?
+* issue/tasks tracking? external app/github issues
 
 # 2nd milestone progress

@@ -29,6 +29,6 @@
 * return values of create (void / id / entity) and update (void / entity)
 * renaming PlayerInfo to.. TeamPlayerAssociation?
 * issue/tasks tracking? external app/github issues
-* move mappings from Manager to Club?
+* move association with teams and players from manager to club
 
 # 2nd milestone progress

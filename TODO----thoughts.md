@@ -24,4 +24,8 @@
 * add javax.Validation annotations to other classes
 * **start working on 2nd milestone**
 
+## Things to discuss:
+
+* return values of create (void / id / entity) and update (void / entity)
+
 # 2nd milestone progress

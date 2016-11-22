@@ -1,7 +1,7 @@
 ## tasks not tracked in trello
 
 1. ~~manager-player association~~
-2. equals/hashcode based on id - ask Adamek
+2. equals/hashcode based on id
 3. ~~advanced javax.validation~~
 4. update tests
  1. Either remove @Transactional if you don't use entity manager in tests, or add @Rollback(false) (discussed on seminar)

@@ -46,3 +46,7 @@ Entity classes were generated from class diagram in Visual Paradigm (teamwork).
 * Team + PlayerInfo - Jan
 * Manager - Andrej
 * Club - Simon
+
+# Second milestone
+
+You can watch our second milestone project on our trello board: https://trello.com/b/7wckGrbo/2nd-milestone

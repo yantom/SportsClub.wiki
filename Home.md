@@ -13,6 +13,7 @@ So we are late again. Sorry. There will be probably some commits after midnight 
 
 * [http://localhost:8080/pa165/#!/admin](http://localhost:8080/pa165/#!/admin)
 * [http://localhost:8080/pa165/#!/manager](http://localhost:8080/pa165/#!/manager)
+
 Thank you for understanding.
 
 ## Official Assignment
